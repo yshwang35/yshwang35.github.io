@@ -232,7 +232,9 @@
                칸은 16:9. 흰 배경 16:9 캔버스(예: 1600x900)로 맞춰 넣으면 칸에 꽉 참.
                클릭하면 원본 크기로 열림. 원본은 originals/papers/ 에 같은 이름으로 보관.
                PDF는 안 되므로 png로 변환해서 넣을 것.
-                 mehtags             Under review
+                 underreview_mehtags        Under review (MeHTAGs)
+                 underreview_causal_field   Under review (CausalField)
+                 심사 중 논문은 underreview_ 를 붙이고, 채택되면 학회 이름으로 바꿈.
                  kdd26-omad          KDD '26
                  icml26w-dprgm       ICML '26 Workshop (DPR-GM)
                  icml26w-aisflow     ICML '26 Workshop (AISFlow)
@@ -256,7 +258,7 @@
             <!-- ===== Under review: MeHTAGs (학회 이름은 적지 않음, 링크는 arXiv 생기면) ===== -->
             <tr class="paper">
               <td class="paper-thumb">
-                <div class="thumb"><span>Under review</span><img data-src="assets/papers/mehtags" alt="Key figure of When Do Heterogeneous Text-Attributed Graphs Need Graphs?"></div>
+                <div class="thumb"><span>Under review</span><img data-src="assets/papers/underreview_mehtags" alt="Key figure of When Do Heterogeneous Text-Attributed Graphs Need Graphs?"></div>
               </td>
               <td class="paper-text">
                 <span class="papertitle">When Do Heterogeneous Text-Attributed Graphs Need Graphs?</span>
@@ -266,6 +268,23 @@
                 <em>Under review</em>
                 <p>
                   Across 15 text representations on six heterogeneous text-attributed graphs, message-passing gains shrink as text encoders get stronger, and a label-free text&ndash;graph alignment score computed before training predicts how much the graph still adds.
+                </p>
+              </td>
+            </tr>
+
+            <!-- ===== Under review: CausalField (학회 이름은 적지 않음, 링크는 arXiv 생기면) ===== -->
+            <tr class="paper">
+              <td class="paper-thumb">
+                <div class="thumb"><span>Under review</span><img data-src="assets/papers/underreview_causal_field" alt="Key figure of Learning Granger Structure over Time and System State from Non-stationary Event Sequences"></div>
+              </td>
+              <td class="paper-text">
+                <span class="papertitle">Learning Granger Structure over Time and System State from Non-stationary Event Sequences</span>
+                <br>
+                Juhyeon Kim, <strong>Youngseok Hwang</strong>, Hyunwoo Park&dagger;
+                <br>
+                <em>Under review</em>
+                <p>
+                  Letting Granger influence vary with time and a slow system state, while a time-varying baseline absorbs drift, keeps drift-driven co-occurrence in non-stationary event sequences from being read as causal edges.
                 </p>
               </td>
             </tr>
